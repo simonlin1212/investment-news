@@ -606,7 +606,7 @@
    "name": "Yahoo Finance",
    "hint": "macro",
    "type": "rss",
-   "url": "https://finance.yahoo.com/news/rssindex"
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC"
   },
   {
    "name": "华尔街见闻",
