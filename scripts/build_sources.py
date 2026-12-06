@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+      "(KHTML, like Gecko) Chrome/141.0 Safari/537.36")
 
 INDUSTRIES = [
  {"key":"ai","name":"AI / 大模型","accent":"#ff5a1f"},
@@ -117,7 +117,7 @@ TIER1 = {
  "macro":[
   ("CNBC","https://www.cnbc.com/id/100003114/device/rss/rss.html"),("Financial Times","https://www.ft.com/rss/home"),
   ("WSJ Markets","https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),("MarketWatch","https://feeds.marketwatch.com/marketwatch/topstories/"),
-  ("Yahoo Finance","https://finance.yahoo.com/news/rssindex"),("华尔街见闻","https://dedicated.wallstreetcn.com/rss.xml"),
+  ("Yahoo Finance","https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC"),("华尔街见闻","https://dedicated.wallstreetcn.com/rss.xml"),
   ("Finextra","https://www.finextra.com/rss/headlines.aspx"),("SEC","https://www.sec.gov/news/pressreleases.rss"),
   ("Federal Reserve","https://www.federalreserve.gov/feeds/press_all.xml"),("Seeking Alpha","https://seekingalpha.com/market_currents.xml"),
   ("东方财富股票","http://rss.eastmoney.com/rss_stock.xml"),("东方财富资讯","http://rss.eastmoney.com/rss_partener.xml"),
